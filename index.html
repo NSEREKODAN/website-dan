@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dan Portfolio</title>
+  <!-- Font Awesome for icons (v6 free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="#home">D<span>A</span>N</a>
+      </div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <main>
+   
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="greeting">Hello, I'm</span>
+          <h1>Nsereko <span class="accent-blue">D</span><span class="accent-red">a</span><span class="accent-green">n</span></h1>
+          <p class="tagline">Full-stack developer & creative problem solver. I build responsive, user-friendly web applications with a touch of color.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div class="social-icons">
+            <a href="https://github.com/NSEREKODAN" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/nsereko-dan-a46128411/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/256758027368" aria-label="Whatsapp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="hero-image">
+           <div class="avatar-frame">
+              <img src="dan1.jpeg" alt="Nsereko Dan">
+           </div>
+       </div>
+      </div>
+    </section>
+
+    
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About <span class="accent-red">Me</span></h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a passionate developer with 5+ years of experience crafting digital solutions. My toolkit includes JavaScript, React, Node.js, and modern CSS. I love turning complex problems into elegant, accessible interfaces.</p>
+            <p>When I'm not coding, you'll find me hiking, experimenting with design trends, or contributing to open source. I believe in clean code, clear communication, and the power of a well-chosen color palette.</p>
+            <ul class="skill-list">
+              <li><i class="fas fa-check-circle accent-green"></i> Frontend: HTML5, CSS3, JavaScript, React</li>
+              <li><i class="fas fa-check-circle accent-blue"></i> Backend: Node.js, Express, MongoDB</li>
+              <li><i class="fas fa-check-circle accent-red"></i> Tools: Git, Figma, VS Code</li>
+            </ul>
+            <a href="#" class="btn btn-primary" id="resumeBtn">Download Resume</a>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <h3>5+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+              <h3>20+</h3>
+              <p>Projects Completed</p>
+            </div>
+            <div class="stat-card">
+              <h3>10+</h3>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">My <span class="accent-blue">Projects</span></h2>
+        <p class="section-subtitle">Here are some of my recent works.</p>
+        <div class="project-grid" id="projectGrid">
+          
+          <div class="project-card">
+            <div class="project-img"><i class="fas fa-laptop-code"></i></div>
+            <div class="project-info">
+              <h3>E-Commerce Platform</h3>
+              <p>React, Node.js, MongoDB. Full-featured store with cart and payment.</p>
+              <a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img"><i class="fas fa-mobile-alt"></i></div>
+            <div class="project-info">
+              <h3>Fitness Tracker App</h3>
+              <p>React Native, Firebase. Track workouts and nutrition.</p>
+              <a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img"><i class="fas fa-paint-brush"></i></div>
+            <div class="project-info">
+              <h3>Portfolio Website</h3>
+              <p>Responsive, modern, with blue/red/green theme.</p>
+              <a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-actions">
+          <button class="btn btn-outline" id="loadMoreBtn"><i class="fas fa-sync-alt"></i> Load More (interactive)</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In <span class="accent-green">Touch</span></h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p><i class="fas fa-envelope accent-blue"></i> nserekodan408@gmail.com</p>
+            <p><i class="fas fa-phone-alt accent-red"></i> +256758027368</p>
+            <p><i class="fas fa-map-marker-alt accent-green"></i> Semuto</p>
+            <div class="social-icons contact-social">
+              <a href="https://github.com/NSEREKODAN"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/nsereko-dan-a46128411/"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://wa.me/256758027368"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://www.facebook.com/zidanzidan.danio"><i class="fab fa-facebook"></i></a>
+            </div>
+          </div>
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+            <p id="formFeedback" class="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer>
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>D<span class="accent-red">A</span><span class="accent-green">N</span><span class="accent-blue"></span></h2>
+          <p>Building digital experiences with a splash of color. Let's connect and create something amazing.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Resume</a></li>
+            <li><a href="#">Uses</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe for updates.</p>
+          <form id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Email address" required>
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </form>
+          <p id="newsletterFeedback" class="newsletter-feedback"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2027 Dan. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
